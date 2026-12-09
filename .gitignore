@@ -1,0 +1,20 @@
+# Vivado / build artefacts
+*.jou
+*.log
+*.str
+*.xpr
+*.dcp
+*.bit
+*.bin
+*.rpt
+.Xil/
+reports/
+reports1/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
